@@ -38,7 +38,7 @@ AcadHub is a comprehensive Android application designed to streamline academic l
 ## 🛠️ Tech Stack
 
 | Layer | Technology |
-|------|------------|
+|-------|------------|
 | Language | Java |
 | IDE | Android Studio |
 | UI | Material Design 3 |
@@ -54,23 +54,55 @@ AcadHub is a comprehensive Android application designed to streamline academic l
 
 AcadHub follows a **Layered Architecture**:
 
-- **Presentation Layer** – Activities, Fragments, UI Components  
-- **Business Logic Layer** – Controllers, Workers, Helpers  
-- **Local Data Layer** – Room Database  
-- **Cloud Data Layer** – Firebase Auth + Firestore  
+- **Presentation Layer** – Activities, Fragments, UI Components
+- **Business Logic Layer** – Controllers, Workers, Helpers
+- **Local Data Layer** – Room Database
+- **Cloud Data Layer** – Firebase Auth + Firestore
 
 This ensures scalability, maintainability, and clean separation of concerns.
-
----
-
-## 📱 Screenshots
-
-> *(Add screenshots here later)*
 
 ---
 
 ## ⚙️ Setup & Installation
 
 1. Clone the repository:
-```bash
-git clone https://github.com/YOUR_USERNAME/AcadHub.git
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/AcadHub.git
+   ```
+
+2. Open the project in **Android Studio**
+
+3. Add your Firebase configuration:
+   - Place `google-services.json` inside the `/app` folder
+
+4. Sync Gradle
+
+5. Run the app on an emulator or physical device
+
+> 🔐 **Important Notes**
+> - `google-services.json` is not included for security reasons.
+> - You must configure your own Firebase project.
+
+---
+
+## 📈 Future Enhancements
+
+- 🤖 AI Study Assistant
+- 💬 Teacher–Student Messaging
+- 📤 Assignment Submission Portal
+- 📊 Performance Analytics Dashboard
+- 📅 Google Calendar Integration
+
+---
+
+## 👩‍💻 Contributors
+
+- Mahek Hingorani - 18
+- Navya Rangwani - 43
+- Khushi Sadhuramani - 44
+
+---
+
+## 📄 License
+
+This project is for academic purposes.

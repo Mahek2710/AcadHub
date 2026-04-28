@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#0F172A</color>
+    <color name="surface">#1E293B</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+
+    <color name="card_assignments">#1E293B</color>
+    <color name="card_notes">#1E293B</color>
+    <color name="card_timetable">#1E293B</color>
+
+    <color name="accent_assignments">#818CF8</color>
+    <color name="accent_notes">#34D399</color>
+    <color name="accent_timetable">#FB923C</color>
+</resources>

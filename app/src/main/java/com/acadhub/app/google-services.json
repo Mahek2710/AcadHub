@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "894612509460",
+    "project_id": "acadhubb",
+    "storage_bucket": "acadhubb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:894612509460:android:145061dc615e246869e801",
+        "android_client_info": {
+          "package_name": "com.acadhub.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDUUNuAPxBBMwQdzo14XqyUtDhroa5JBOk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

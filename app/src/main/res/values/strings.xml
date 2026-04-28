@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">AcadHub</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_assignments">Assignments</string>
+    <string name="title_notes">My Notes</string>
+    <string name="title_timetable">Weekly Timetable</string>
+    <string name="btn_login">Login</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <!-- Replace with your actual Web Client ID from Firebase Console -> Authentication -> Sign-in method -> Google -->
+    <string name="default_web_client_id">894612509460-your-actual-client-id.apps.googleusercontent.com</string>
+</resources>
